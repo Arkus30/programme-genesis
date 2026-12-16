@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programme Genesis — Arkan Robotics</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-left">
+        <div class="logo">
+          <span class="logo-icon">◈</span>
+          <div class="logo-text">
+            <span class="logo-main">PROGRAMME GENESIS</span>
+            <span class="logo-sub">Arkan Robotics // Sanctuaire</span>
+          </div>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-btn active" data-tab="map">
+          <span class="nav-icon">🗺</span> Carte
+        </button>
+        <button class="nav-btn" data-tab="archives">
+          <span class="nav-icon">📂</span> Archives
+        </button>
+        <button class="nav-btn" data-tab="status">
+          <span class="nav-icon">📡</span> Statut Global
+        </button>
+      </nav>
+      <div class="header-right">
+        <div class="status-indicator" id="global-status">
+          <span class="pulse"></span>
+          <span class="status-text">SYSTÈME OPÉRATIONNEL</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+      <!-- TAB: CARTE -->
+      <section id="tab-map" class="tab active">
+        <div class="map-container">
+          <div class="map-wrapper" id="map-wrapper">
+            <!-- L'image de fond sera placée ici -->
+            <img src="assets/map-placeholder.png" alt="Carte de l'île Genesis" id="map-image" class="map-image" />
+            
+            <!-- Zones cliquables (générées en JS) -->
+            <div id="zones-layer" class="zones-layer"></div>
+          </div>
+
+          <!-- Panneau latéral d'info -->
+          <aside class="side-panel" id="side-panel">
+            <div class="panel-header">
+              <h2 id="panel-title">Sélectionnez une zone</h2>
+              <button class="panel-close" id="panel-close">×</button>
+            </div>
+            <div class="panel-body" id="panel-body">
+              <p class="panel-placeholder">Cliquez sur une zone de la carte pour afficher ses informations.</p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Légende -->
+        <div class="legend">
+          <div class="legend-item">
+            <span class="legend-dot status-actif"></span> Actif
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot status-maintenance"></span> Maintenance
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot status-turbulences"></span> Turbulences
+          </div>
+          <div class="legend-item">
+            <span class="legend-dot status-inactif"></span> Inactif
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: ARCHIVES -->
+      <section id="tab-archives" class="tab">
+        <div class="archives-container">
+          <div class="archives-header">
+            <h2>Archives & Rapports</h2>
+            <div class="archives-filters">
+              <button class="filter-btn active" data-filter="all">Tous</button>
+              <button class="filter-btn" data-filter="securite">Sécurité</button>
+              <button class="filter-btn" data-filter="scientifique">Scientifique</button>
+              <button class="filter-btn" data-filter="incident">Incident</button>
+              <button class="filter-btn" data-filter="interne">Interne</button>
+            </div>
+          </div>
+          <div class="archives-list" id="archives-list">
+            <!-- Généré en JS -->
+          </div>
+          <div class="archives-empty" id="archives-empty">
+            <p>Aucun rapport disponible pour le moment.</p>
+            <p class="hint">Les rapports pourront être ajoutés via le fichier <code>data/reports.json</code></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB: STATUT GLOBAL -->
+      <section id="tab-status" class="tab">
+        <div class="status-container">
+          <h2>Vue d'ensemble du Sanctuaire</h2>
+          <div class="status-grid" id="status-grid">
+            <!-- Généré en JS -->
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <span>Programme Genesis // Arkan Robotics</span>
+      <span class="footer-sep">|</span>
+      <span id="last-update">Dernière mise à jour : —</span>
+    </footer>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
