@@ -768,8 +768,11 @@ html, body {
   to { opacity: 1; transform: translateY(0); }
 }
 
-.splash-logo {
-  margin-bottom: 48px;
+.splash-logo-img {
+  width: 120px;          /* ajuste selon ton logo */
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 20px rgba(61, 214, 140, 0.35));
 }
 
 .splash-icon {
@@ -887,11 +890,10 @@ html, body {
   width: 320px;
 }
 
-.loader-logo {
-  font-size: 36px;
-  color: var(--accent);
-  margin-bottom: 24px;
-  animation: pulse 1.5s ease-in-out infinite;
+.loader-logo-img {
+  width: 64px;
+  height: auto;
+  margin-bottom: 20px;
 }
 
 .loader-text {
