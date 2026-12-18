@@ -743,6 +743,13 @@ html, body {
     flex-wrap: wrap;
     gap: 10px;
   }
+
+  .legend-separator {
+  width: 1px;
+  height: 14px;
+  background: var(--border);
+  margin: 0 6px;
+  }
 }
 
 /* ===== SPLASH SCREEN ===== */
