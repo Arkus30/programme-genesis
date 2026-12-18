@@ -15,38 +15,20 @@ function getAudio() {
   return audioCtx;
 }
 
+const sounds = {
+  soft: new Audio('assets/sounds/click.mp3'),
+  confirm: new Audio('assets/sounds/confirm.mp3'),
+  boot: new Audio('assets/sounds/boot.mp3')
+};
+
+// Volume par défaut
+Object.values(sounds).forEach(s => s.volume = 0.4);
+
 function playClick(type = 'soft') {
-  try {
-    const ctx = getAudio();
-    const osc = ctx.createOscillator();
-    const gain = ctx.createGain();
-
-    osc.connect(gain);
-    gain.connect(ctx.destination);
-
-    if (type === 'soft') {
-      osc.frequency.value = 420;
-      gain.gain.setValueAtTime(0.08, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.08);
-      osc.start(ctx.currentTime);
-      osc.stop(ctx.currentTime + 0.08);
-    } else if (type === 'confirm') {
-      osc.frequency.value = 620;
-      gain.gain.setValueAtTime(0.1, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.12);
-      osc.start(ctx.currentTime);
-      osc.stop(ctx.currentTime + 0.12);
-    } else if (type === 'boot') {
-      osc.type = 'square';
-      osc.frequency.setValueAtTime(180, ctx.currentTime);
-      osc.frequency.exponentialRampToValueAtTime(480, ctx.currentTime + 0.25);
-      gain.gain.setValueAtTime(0.06, ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.3);
-      osc.start(ctx.currentTime);
-      osc.stop(ctx.currentTime + 0.3);
-    }
-  } catch (e) {
-    // silencieux si audio bloqué
+  const sound = sounds[type];
+  if (sound) {
+    sound.currentTime = 0;
+    sound.play().catch(() => {}); // ignore si le navigateur bloque
   }
 }
 
