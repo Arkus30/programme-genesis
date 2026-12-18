@@ -79,6 +79,11 @@ html, body {
   gap: 10px;
 }
 
+.logo-img {
+  height: 28px;        
+  width: auto;
+}
+
 .logo-icon {
   font-size: 22px;
   color: var(--accent);
