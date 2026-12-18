@@ -893,6 +893,7 @@ html, body {
 .loader-content {
   text-align: center;
   width: 320px;
+  max-width: 90vw;
 }
 
 .loader-logo {
