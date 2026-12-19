@@ -292,7 +292,6 @@ function showReportDetail(report) {
 
   list.innerHTML = `
     <div class="report-detail">
-      <button class="btn-back" id="btn-back-reports">← Retour aux archives</button>
       <div class="report-detail-header">
         <h2>${report.title}</h2>
         <span class="report-tag ${report.category}">${report.category}</span>
@@ -416,7 +415,6 @@ function showReportDetail(report) {
   
   list.innerHTML = `
     <div class="report-detail">
-      <button class="btn-back" id="btn-back-reports">← Retour aux archives</button>
       <div class="report-detail-header">
         <h2>${report.title}</h2>
         <span class="report-tag ${report.category}">${report.category}</span>
