@@ -355,7 +355,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Secteur aquatique.",
-    x: 79, y: 50, w: 5, h: 4
+    x: 70, y: 40, w: 5, h: 5
   }
 ];
 
@@ -378,4 +378,4 @@ const REPORTS = [
   }
 ];
 
-const LAST_UPDATE = "2026-12-19";
+const LAST_UPDATE = "19 / 12 / 2026";
