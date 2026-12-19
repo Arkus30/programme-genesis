@@ -324,7 +324,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone volcanique.",
-    x: 25, y: 18, w: 6, h: 5
+    x: 30, y: 20, w: 8, h: 8
   },
   {
     id: "zone-montagneuse",
@@ -335,7 +335,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Massif montagneux.",
-    x: 31, y: 13, w: 7, h: 4
+    x: 31, y: 13, w: 9, h: 6
   },
   {
     id: "falaise",
@@ -346,7 +346,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Falaises escarpées.",
-    x: 28, y: 24, w: 6, h: 4
+    x: 26, y: 26, w: 3, h: 7
   },
 
   // ===================== AQUATIQUE =====================
