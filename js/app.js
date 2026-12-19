@@ -232,6 +232,7 @@ function formatCategory(cat) {
 }
 
 // -------------------- ARCHIVES --------------------
+// -------------------- ARCHIVES --------------------
 function initArchives() {
   const list = document.getElementById('archives-list');
   const empty = document.getElementById('archives-empty');
@@ -254,30 +255,31 @@ function initArchives() {
     list.style.display = 'flex';
 
     filtered
-  .sort((a, b) => new Date(b.date) - new Date(a.date))
-  .forEach(report => {
-    const card = document.createElement('div');
-    card.className = 'report-card';
-    card.innerHTML = `
-      <div class="report-header">
-        <span class="report-title">${report.title}</span>
-        <span class="report-tag ${report.category}">${report.category}</span>
-      </div>
-      <div class="report-meta">
-        <span>${report.date}</span>
-        <span>${report.author || '—'}</span>
-      </div>
-      <p class="report-excerpt">${report.excerpt || ''}</p>
-    `;
-    
-    // Clic pour afficher le contenu complet
-    card.addEventListener('click', () => {
-      showReportDetail(report);
-    });
-    
-    list.appendChild(card);
-  });
+      .sort((a, b) => new Date(b.date) - new Date(a.date))
+      .forEach(report => {
+        const card = document.createElement('div');
+        card.className = 'report-card';
+        card.innerHTML = `
+          <div class="report-header">
+            <span class="report-title">${report.title}</span>
+            <span class="report-tag ${report.category}">${report.category}</span>
+          </div>
+          <div class="report-meta">
+            <span>${report.date}</span>
+            <span>${report.author || '—'}</span>
+          </div>
+          <p class="report-excerpt">${report.excerpt || ''}</p>
+        `;
 
+        card.addEventListener('click', () => {
+          showReportDetail(report);
+        });
+
+        list.appendChild(card);
+      });
+  }
+
+  // Les filtres (bien en dehors de renderReports)
   filters.forEach(btn => {
     btn.addEventListener('click', () => {
       playClick('soft');
@@ -287,7 +289,39 @@ function initArchives() {
     });
   });
 
+  // Premier affichage
   renderReports();
+}
+
+function showReportDetail(report) {
+  const list = document.getElementById('archives-list');
+  const empty = document.getElementById('archives-empty');
+
+  empty.style.display = 'none';
+  list.style.display = 'block';
+
+  list.innerHTML = `
+    <div class="report-detail">
+      <button class="btn-back" id="btn-back-reports">← Retour aux archives</button>
+      <div class="report-detail-header">
+        <h2>${report.title}</h2>
+        <span class="report-tag ${report.category}">${report.category}</span>
+      </div>
+      <div class="report-meta">
+        <span>${report.date}</span>
+        <span>${report.author || '—'}</span>
+      </div>
+      <div class="report-content">
+        ${report.content || report.excerpt || '<p>Aucun contenu détaillé.</p>'}
+      </div>
+    </div>
+  `;
+
+  document.getElementById('btn-back-reports').addEventListener('click', () => {
+    const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
+    // On réaffiche la liste avec le bon filtre
+    initArchives(); // simple et efficace
+  });
 }
 
 // -------------------- STATUS GRID --------------------
