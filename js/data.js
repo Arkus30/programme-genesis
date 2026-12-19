@@ -1,9 +1,7 @@
-// ============================================================
-//  PROGRAMME GENESIS — Données des POI
-// ============================================================
+//  Données des POI
 
 const ZONES = [
-  // ===================== PARC CENTRAL (ACTIF) =====================
+  // ===================== PARC CENTRAL =====================
   {
     id: "visitor-center",
     name: "Visitor Center",
@@ -335,7 +333,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Massif montagneux.",
-    x: 31, y: 10, w: 15, h: 10
+    x: 27, y: 7, w: 15, h: 10
   },
   {
     id: "falaise",
@@ -346,32 +344,10 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Falaises escarpées.",
-    x: 25, y: 26, w: 2, h: 10
+    x: 25.5, y: 26, w: 2, h: 10
   },
 
   // ===================== AQUATIQUE =====================
-  {
-    id: "grand-large",
-    name: "Grand Large",
-    type: "POI",
-    category: "biome-aquatique",
-    status: "Inactif",
-    dinos: 0,
-    species: [],
-    notes: "Eaux libres.",
-    x: 86, y: 48, w: 5, h: 5
-  },
-  {
-    id: "profondeurs-luminescentes",
-    name: "Profondeurs Luminescentes",
-    type: "POI",
-    category: "biome-aquatique",
-    status: "Inactif",
-    dinos: 0,
-    species: [],
-    notes: "Zone abyssale.",
-    x: 84, y: 56, w: 5, h: 4
-  },
   {
     id: "secteur-aqua",
     name: "Secteur Aqua",
@@ -387,28 +363,19 @@ const ZONES = [
 
 const REPORTS = [
   {
-    id: "rpt-003",
-    title: "Incident - Fuite de confinement",
-    date: "2026-12-15",
-    author: "Security HQ",
-    category: "incident",
-    excerpt: "Brèche détectée dans l'enclos des Atrociraptors. Situation maîtrisée.",
+    id: "rpt-001",
+    title: "Information - Site en Ligne",
+    date: "19/12/2026",
+    author: "Arkan Robotics",
+    category: "interne",
+    excerpt: "Connexion réussie, disponible pour tout le personnel.",
     content: `
-      <p><strong>Rapport d'incident n°47</strong></p>
-      <p><u>Date :</u> 15 décembre 2026 — 03h42</p>
-      <p><u>Localisation :</u> Enclos des Atrociraptors</p>
+      <p><strong>Information</strong></p>
+      <p><u>Date :</u> 19 décembre 2026 - 03h42</p>
+      <p><u>Localisation :</u> N/A </p>
       <br>
-      <p><strong>Résumé :</strong><br>
-      Une brèche a été détectée sur la clôture est. Deux spécimens ont momentanément quitté la zone sécurisée.</p>
-      <p><strong>Mesures prises :</strong></p>
-      <ul>
-        <li>Activation du protocole de confinement</li>
-        <li>Équipes de rangers déployées</li>
-        <li>Spécimens récupérés sans perte</li>
-      </ul>
-      <p><strong>Statut :</strong> <span style="color:#3dd68c">Résolu</span></p>
-      <p><s>Ancienne évaluation de risque : Critique</s></p>
-      <p>Zone concernée : <span class="censored">Coordonnées exactes classifiées</span></p>
+      <p><strong>À tout le personnel</strong><br>
+      Le réseau satellite du complexe Genesis est désormais opérationnel. et disponible d'accès à tout le personnel.</p>
     `
   }
 ];
