@@ -228,7 +228,7 @@ html, body {
   pointer-events: none;
 }
 
-/* Zones layer - absolute over the image */
+/* Zones layer */
 .zones-layer {
   position: absolute;
   top: 0;
@@ -780,7 +780,7 @@ html, body {
 }
 
 .splash-logo-img {
-  width: 120px;          /* ajuste selon ton logo */
+  width: 120px;          
   height: auto;
   margin-bottom: 20px;
   filter: drop-shadow(0 0 20px rgba(61, 214, 140, 0.35));
@@ -918,7 +918,7 @@ html, body {
   color: var(--text-secondary);
   letter-spacing: 0.06em;
   margin-bottom: 22px;
-  min-height: 40px;          /* empêche le saut de ligne bizarre */
+  min-height: 40px;          
   display: flex;
   align-items: center;
   justify-content: center;
@@ -949,7 +949,6 @@ html, body {
   color: var(--text-muted);
 }
 
-/* Utility */
 .hidden {
   display: none !important;
 }
@@ -959,7 +958,6 @@ html, body {
 }
 
 
-/* Rapport détaillé */
 .report-detail {
   background: var(--bg-card);
   border: 1px solid var(--border);
