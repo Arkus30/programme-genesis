@@ -1,12 +1,8 @@
-// ============================================================
-//  PROGRAMME GENESIS — Application principale
-// ============================================================
-
 document.addEventListener('DOMContentLoaded', () => {
   initSplash();
 });
 
-// -------------------- AUDIO (sons simples via Web Audio) --------------------
+// -------------------- AUDIO --------------------
 const AudioCtx = window.AudioContext || window.webkitAudioContext;
 let audioCtx = null;
 
@@ -21,14 +17,13 @@ const sounds = {
   boot: new Audio('assets/boot.mp3')
 };
 
-// Volume par défaut
 Object.values(sounds).forEach(s => s.volume = 0.4);
 
 function playClick(type = 'soft') {
   const sound = sounds[type];
   if (sound) {
     sound.currentTime = 0;
-    sound.play().catch(() => {}); // ignore si le navigateur bloque
+    sound.play().catch(() => {}); 
   }
 }
 
@@ -43,12 +38,10 @@ function initSplash() {
     playClick('confirm');
     splash.classList.add('hidden');
 
-    // Afficher le loader
     loader.classList.remove('hidden');
     startLoadingSequence().then(() => {
       loader.classList.add('hidden');
       app.classList.remove('hidden');
-      // Lancer l'app principale
       bootApp();
     });
   });
@@ -232,7 +225,6 @@ function formatCategory(cat) {
 }
 
 // -------------------- ARCHIVES --------------------
-// -------------------- ARCHIVES --------------------
 function initArchives() {
   const list = document.getElementById('archives-list');
   const empty = document.getElementById('archives-empty');
@@ -279,7 +271,6 @@ function initArchives() {
       });
   }
 
-  // Les filtres (bien en dehors de renderReports)
   filters.forEach(btn => {
     btn.addEventListener('click', () => {
       playClick('soft');
@@ -289,7 +280,6 @@ function initArchives() {
     });
   });
 
-  // Premier affichage
   renderReports();
 }
 
@@ -319,8 +309,7 @@ function showReportDetail(report) {
 
   document.getElementById('btn-back-reports').addEventListener('click', () => {
     const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
-    // On réaffiche la liste avec le bon filtre
-    initArchives(); // simple et efficace
+    initArchives(); 
   });
 }
 
