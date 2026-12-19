@@ -385,7 +385,7 @@ const ZONES = [
   }
 ];
 
-const REPORTS = [];
+const REPORTS = [
   {
     id: "rpt-003",
     title: "Incident - Fuite de confinement",
@@ -411,5 +411,6 @@ const REPORTS = [];
       <p>Zone concernée : <span class="censored">Coordonnées exactes classifiées</span></p>
     `
   }
+];
 
 const LAST_UPDATE = "2026-12-19";
