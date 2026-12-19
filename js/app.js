@@ -409,9 +409,9 @@ function showReportDetail(report) {
   `;
   
   document.getElementById('btn-back-reports').addEventListener('click', () => {
-    // On re-render la liste
+    
     const activeFilter = document.querySelector('.filter-btn.active')?.dataset.filter || 'all';
-    // Appelle à nouveau renderReports (il faut que la fonction soit accessible)
-    location.reload(); // solution simple temporaire
+   
+    location.reload(); 
   });
 }
