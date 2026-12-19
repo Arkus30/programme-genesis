@@ -1,5 +1,3 @@
-//  Données des POI
-
 const ZONES = [
   // ===================== PARC CENTRAL =====================
   {
