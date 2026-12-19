@@ -16,9 +16,9 @@ function getAudio() {
 }
 
 const sounds = {
-  soft: new Audio('assets/sounds/click.mp3'),
-  confirm: new Audio('assets/sounds/confirm.mp3'),
-  boot: new Audio('assets/sounds/boot.mp3')
+  soft: new Audio('assets/click.mp3'),
+  confirm: new Audio('assets/confirm.mp3'),
+  boot: new Audio('assets/boot.mp3')
 };
 
 // Volume par défaut
@@ -64,9 +64,9 @@ function startLoadingSequence() {
       { p: 12, msg: 'Connexion au réseau Arkan...' },
       { p: 28, msg: 'Authentification biométrique...' },
       { p: 45, msg: 'Chargement des protocoles de sécurité...' },
-      { p: 62, msg: 'Synchronisation des enclos...' },
-      { p: 78, msg: 'Initialisation de la cartographie...' },
-      { p: 91, msg: 'Vérification des systèmes critiques...' },
+      { p: 62, msg: 'Synchronisation...' },
+      { p: 78, msg: 'Initialisation des données satellites...' },
+      { p: 91, msg: 'Vérification des systèmes de sécurité...' },
       { p: 100, msg: 'Accès autorisé. Bienvenue.' }
     ];
 
