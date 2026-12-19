@@ -958,3 +958,70 @@ html, body {
 .app.hidden {
   display: none;
 }
+
+
+/* Rapport détaillé */
+.report-detail {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+.report-detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.report-detail-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.report-content {
+  margin-top: 20px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.report-content strong {
+  color: var(--text-primary);
+}
+
+.report-content code {
+  background: var(--bg-deep);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+}
+
+.censored {
+  background: #333;
+  color: transparent;
+  border-radius: 2px;
+  padding: 0 4px;
+  user-select: none;
+}
+
+.btn-back {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  cursor: pointer;
+  margin-bottom: 18px;
+  transition: all 0.15s;
+}
+
+.btn-back:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
