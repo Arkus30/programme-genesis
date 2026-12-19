@@ -386,4 +386,30 @@ const ZONES = [
 ];
 
 const REPORTS = [];
+{
+  id: "rpt-003",
+  title: "Incident — Fuite de confinement",
+  date: "2026-12-15",
+  author: "Security HQ",
+  category: "incident",
+  excerpt: "Brèche détectée dans l'enclos des Atrociraptors. Situation maîtrisée.",
+  content: `
+    <p><strong>Rapport d'incident n°47</strong></p>
+    <p><u>Date :</u> 15 décembre 2026 — 03h42</p>
+    <p><u>Localisation :</u> Enclos des Atrociraptors</p>
+    <br>
+    <p><strong>Résumé :</strong><br>
+    Une brèche a été détectée sur la clôture est. Deux spécimens ont momentanément quitté la zone sécurisée.</p>
+    <p><strong>Mesures prises :</strong></p>
+    <ul>
+      <li>Activation du protocole de confinement</li>
+      <li>Équipes de rangers déployées</li>
+      <li>Spécimens récupérés sans perte</li>
+    </ul>
+    <p><strong>Statut :</strong> <span style="color:#3dd68c">Résolu</span></p>
+    <p><s>Ancienne évaluation de risque : Critique</s></p>
+    <p>Zone concernée : <span class="censored">Coordonnées exactes classifiées</span></p>
+  `
+}
+
 const LAST_UPDATE = "2026-12-19";
