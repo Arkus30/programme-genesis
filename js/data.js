@@ -191,7 +191,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Vastes plaines.",
-    x: 68, y: 58, w: 6, h: 5
+    x: 60, y: 80, w: 10, h: 10
   },
   {
     id: "zone-de-ponte",
@@ -205,14 +205,14 @@ const ZONES = [
     x: 72, y: 52, w: 5, h: 4
   },
   {
-    id: "plaine",
-    name: "Plaine",
+    id: "vallee",
+    name: "Vallée",
     type: "POI",
     category: "biome-plaines",
     status: "Inactif",
     dinos: 0,
     species: [],
-    notes: "Plaine ouverte.",
+    notes: "Vallée.",
     x: 74, y: 62, w: 5, h: 4
   },
 
@@ -261,7 +261,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone marécageuse.",
-    x: 60, y: 8, w: 5, h: 4
+    x: 65, y: 8, w: 6, h: 6
   },
   {
     id: "mangrove",
@@ -272,7 +272,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Mangrove non réclamée.",
-    x: 60, y: 15, w: 5, h: 4
+    x: 65, y: 20, w: 8, h: 6
   },
 
   // ===================== NEIGE =====================
