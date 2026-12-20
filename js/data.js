@@ -261,7 +261,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone marécageuse.",
-    x: 50, y: 8, w: 5, h: 4
+    x: 60, y: 8, w: 5, h: 4
   },
   {
     id: "mangrove",
@@ -272,7 +272,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Mangrove non réclamée.",
-    x: 50, y: 10, w: 5, h: 4
+    x: 60, y: 15, w: 5, h: 4
   },
 
   // ===================== NEIGE =====================
