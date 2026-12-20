@@ -285,7 +285,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Plaines enneigées.",
-    x: 48, y: 14, w: 6, h: 4
+    x: 48, y: 14, w: 10, h: 6
   },
   {
     id: "foret-enneigee",
@@ -296,7 +296,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Forêt couverte de neige.",
-    x: 41, y: 16, w: 5, h: 4
+    x: 45, y: 20, w: 5, h: 4
   },
   {
     id: "toundra",
@@ -307,7 +307,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Toundra non réclamée.",
-    x: 55, y: 12, w: 5, h: 4
+    x: 57, y: 12, w: 5, h: 10
   },
 
   // ===================== VOLCANIQUE =====================
