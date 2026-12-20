@@ -191,7 +191,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Vastes plaines.",
-    x: 60, y: 80, w: 10, h: 10
+    x: 60, y: 80, w: 13, h: 10
   },
   {
     id: "zone-de-ponte",
@@ -213,7 +213,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Vallée.",
-    x: 60, y: 85, w: 6, h: 4
+    x: 62, y: 88, w: 7, h: 4
   },
 
   // ===================== DÉSERT =====================
@@ -261,7 +261,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone marécageuse.",
-    x: 65, y: 8, w: 8, h: 6
+    x: 63, y: 8, w: 9, h: 10
   },
   {
     id: "mangrove",
