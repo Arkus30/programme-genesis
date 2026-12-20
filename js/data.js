@@ -226,7 +226,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Canyon aride.",
-    x: 27, y: 70, w: 3, h: 9
+    x: 26, y: 67, w: 3, h: 13
   },
   {
     id: "oasis",
@@ -248,7 +248,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Dunes non réclamées.",
-    x: 35, y: 85, w: 15, h: 10
+    x: 30, y: 87, w: 20, h: 10
   },
 
   // ===================== MARÉCAGE =====================
@@ -307,7 +307,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Toundra non réclamée.",
-    x: 57, y: 10, w: 5, h: 18.5
+    x: 57, y: 9, w: 5, h: 18.5
   },
 
   // ===================== VOLCANIQUE =====================
