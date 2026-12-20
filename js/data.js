@@ -213,7 +213,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Vallée.",
-    x: 62, y: 90, w: 7, h: 4
+    x: 62, y: 92, w: 7, h: 4
   },
 
   // ===================== DÉSERT =====================
@@ -226,7 +226,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Canyon aride.",
-    x: 22, y: 70, w: 3, h: 9
+    x: 27, y: 70, w: 3, h: 9
   },
   {
     id: "oasis",
@@ -248,7 +248,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Dunes non réclamées.",
-    x: 40, y: 80, w: 10, h: 10
+    x: 35, y: 85, w: 15, h: 10
   },
 
   // ===================== MARÉCAGE =====================
