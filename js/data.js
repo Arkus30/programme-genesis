@@ -64,7 +64,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Héliport principal.",
-    x: 45, y: 54, w: 4, h: 4
+    x: 45, y: 52, w: 4, h: 4
   },
   {
     id: "bassin-mosasaurus",
@@ -75,7 +75,7 @@ const ZONES = [
     dinos: 1,
     species: ["Mosasaurus"],
     notes: "Bassin de confinement.",
-    x: 57, y: 40, w: 7, h: 6
+    x: 57, y: 39, w: 7, h: 6
   },
   {
     id: "enclo-atrociraptors",
@@ -86,7 +86,7 @@ const ZONES = [
     dinos: 0,
     species: ["Atrociraptor"],
     notes: "Enclos sécurisé des Atrociraptors.",
-    x: 38, y: 37, w: 5, h: 5
+    x: 40, y: 37, w: 5, h: 5
   },
   {
     id: "enclos-tarbosaure",
@@ -108,7 +108,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Confinement des hybrides. Accès restreint.",
-    x: 48, y: 33, w: 6, h: 5
+    x: 48, y: 32, w: 6, h: 5
   },
 
   // ===================== FORÊT =====================
@@ -121,7 +121,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone forestière principale.",
-    x: 32, y: 50, w: 6, h: 6
+    x: 31, y: 50, w: 6, h: 6
   },
   {
     id: "foret-profonde",
@@ -320,7 +320,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone volcanique.",
-    x: 25, y: 21, w: 15, h: 15
+    x: 25, y: 21, w: 13, h: 15
   },
   {
     id: "zone-montagneuse",
