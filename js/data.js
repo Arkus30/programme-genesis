@@ -86,7 +86,7 @@ const ZONES = [
     dinos: 0,
     species: ["Atrociraptor"],
     notes: "Enclos sécurisé des Atrociraptors.",
-    x: 40, y: 37, w: 5, h: 5
+    x: 41, y: 37, w: 5, h: 5
   },
   {
     id: "enclos-tarbosaure",
@@ -320,7 +320,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone volcanique.",
-    x: 25, y: 21, w: 13, h: 15
+    x: 27, y: 21, w: 13, h: 15
   },
   {
     id: "zone-montagneuse",
@@ -374,6 +374,10 @@ const REPORTS = [
       <br>
       <p><strong>À tout le personnel</strong><br>
       Le réseau satellite du complexe Genesis est désormais opérationnel. et disponible d'accès à tout le personnel.</p>
+      <img src="assets/logo-genesis.jpg" alt="Logo Genesis" class="report-image">
+      <p style="font-size: 12px; color: var(--text-muted); margin-top: -8px;">
+        <em>Genesis Corp.</em>
+      </p>
     `
   }
 ];
