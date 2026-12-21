@@ -121,7 +121,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone forestière principale.",
-    x: 32, y: 48, w: 6, h: 6
+    x: 32, y: 50, w: 6, h: 6
   },
   {
     id: "foret-profonde",
@@ -132,7 +132,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone non réclamée.",
-    x: 32, y: 55, w: 7, h: 7
+    x: 32, y: 60, w: 5, h: 9
   },
   {
     id: "ruines-yliana",
@@ -178,7 +178,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Jungle dense non réclamée.",
-    x: 40, y: 72, w: 15, h: 8
+    x: 38, y: 72, w: 14, h: 8
   },
 
   // ===================== PLAINES =====================
