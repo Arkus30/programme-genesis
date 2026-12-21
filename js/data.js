@@ -9,7 +9,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Centre d'accueil principal des visiteurs.",
-    x: 47, y: 35, w: 7, h: 7
+    x: 47, y: 38, w: 7, h: 7
   },
   {
     id: "security-hq",
@@ -31,7 +31,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Porte principale d'accès aux visiteurs depuis le port.",
-    x: 49, y: 50, w: 5, h: 3
+    x: 50, y: 52, w: 5, h: 3
   },
   {
     id: "research-lab",
@@ -64,7 +64,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Héliport principal.",
-    x: 43, y: 54, w: 4, h: 4
+    x: 45, y: 54, w: 4, h: 4
   },
   {
     id: "bassin-mosasaurus",
@@ -75,7 +75,7 @@ const ZONES = [
     dinos: 1,
     species: ["Mosasaurus"],
     notes: "Bassin de confinement.",
-    x: 57, y: 40, w: 6, h: 5
+    x: 57, y: 40, w: 7, h: 6
   },
   {
     id: "enclo-atrociraptors",
@@ -97,7 +97,7 @@ const ZONES = [
     dinos: 0,
     species: ["Tarbosaurus"],
     notes: "Enclos sécurisé des Tarbosaures.",
-    x: 56, y: 34, w: 5, h: 5
+    x: 56, y: 33, w: 5, h: 5
   },
   {
     id: "zone-hybride",
@@ -108,7 +108,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Confinement des hybrides. Accès restreint.",
-    x: 49, y: 49, w: 6, h: 5
+    x: 48, y: 33, w: 6, h: 5
   },
 
   // ===================== FORÊT =====================
@@ -143,7 +143,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Ruines anciennes.",
-    x: 33, y: 66, w: 5, h: 4
+    x: 33, y: 67, w: 5, h: 4
   },
   {
     id: "vallee-foret",
@@ -178,7 +178,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Jungle dense non réclamée.",
-    x: 38, y: 72, w: 14, h: 8
+    x: 39, y: 73, w: 14, h: 8
   },
 
   // ===================== PLAINES =====================
@@ -320,7 +320,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone volcanique.",
-    x: 31, y: 21, w: 9, h: 10
+    x: 25, y: 21, w: 15, h: 15
   },
   {
     id: "zone-montagneuse",
