@@ -143,7 +143,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Ruines anciennes.",
-    x: 19, y: 52, w: 5, h: 4
+    x: 32, y: 64, w: 5, h: 4
   },
   {
     id: "vallee-foret",
@@ -154,7 +154,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Vallée forestière.",
-    x: 26, y: 54, w: 5, h: 4
+    x: 36, y: 54, w: 5, h: 5
   },
   {
     id: "clairiere",
@@ -165,7 +165,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Clairière non réclamée.",
-    x: 28, y: 46, w: 4, h: 3
+    x: 35, y: 46, w: 4, h: 3
   },
 
   // ===================== JUNGLE =====================
@@ -178,7 +178,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Jungle dense non réclamée.",
-    x: 32, y: 64, w: 6, h: 5
+    x: 50, y: 70, w: 15, h: 10
   },
 
   // ===================== PLAINES =====================
