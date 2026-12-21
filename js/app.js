@@ -211,8 +211,8 @@ function showZoneInfo(zone) {
 
 function formatCategory(cat) {
   const map = {
-    'zone-humaine': 'Zone Humaine',
-    'enclos': 'Enclos Fermé',
+    'parc-central': 'Zone Centrale',
+    'biome-jungle': 'Biome Jungle',
     'biome-foret': 'Biome Forêt',
     'biome-plaines': 'Biome Plaines',
     'biome-marecage': 'Biome Marécage',
