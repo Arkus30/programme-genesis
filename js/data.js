@@ -374,7 +374,7 @@ const REPORTS = [
       <br>
       <p><strong>À tout le personnel</strong><br>
       Le réseau satellite du complexe Genesis est désormais opérationnel. et disponible d'accès à tout le personnel.</p>
-      <img src="assets/logo-genesis.jpg" alt="Logo Genesis" class="report-image">
+      <img src="assets/logo-genesis.png" alt="Logo Genesis" class="report-image">
       <p style="font-size: 12px; color: var(--text-muted); margin-top: -8px;">
         <em>Genesis Corp.</em>
       </p>
