@@ -71,7 +71,7 @@ const ZONES = [
     name: "Bassin Mosasaurus",
     type: "Enclos",
     category: "parc-central",
-    status: "Actif",
+    status: "Turbulence",
     dinos: 1,
     species: ["Mosasaurus"],
     notes: "Bassin de confinement.",
@@ -131,7 +131,7 @@ const ZONES = [
     status: "Inactif",
     dinos: 0,
     species: [],
-    notes: "Zone non réclamée.",
+    notes: "Zone profonde de la forêt principale, non réclamée.",
     x: 32, y: 57, w: 5, h: 9
   },
   {
@@ -142,7 +142,7 @@ const ZONES = [
     status: "Inactif",
     dinos: 0,
     species: [],
-    notes: "Ruines anciennes.",
+    notes: "Ruines locales.",
     x: 33, y: 67, w: 5, h: 4
   },
   {
