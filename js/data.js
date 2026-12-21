@@ -2,58 +2,58 @@ const ZONES = [
   // ===================== PARC CENTRAL =====================
   {
     id: "visitor-center",
-    name: "Visitor Center",
+    name: "Centre Visiteur",
     type: "Bâtiment",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
     notes: "Centre d'accueil principal des visiteurs.",
-    x: 47, y: 40, w: 5, h: 4
+    x: 47, y: 35, w: 7, h: 7
   },
   {
     id: "security-hq",
-    name: "Security HQ",
+    name: "Complexe Arkan Robotics",
     type: "Bâtiment",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
-    notes: "Quartier général de la sécurité.",
+    notes: "Quartier général de Arkan Robotics sur l'île.",
     x: 41, y: 44, w: 5, h: 4
   },
   {
     id: "main-gate",
-    name: "Main Gate",
+    name: "Entrée principale visiteurs",
     type: "Infrastructure",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
-    notes: "Porte principale d'accès.",
-    x: 48, y: 48, w: 5, h: 3
+    notes: "Porte principale d'accès aux visiteurs depuis le port.",
+    x: 49, y: 50, w: 5, h: 3
   },
   {
     id: "research-lab",
-    name: "Research Lab",
+    name: "Laboratoire de recherche",
     type: "Bâtiment",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
-    notes: "Laboratoire de recherche.",
+    notes: "Laboratoire de recherche de Genesis Corp.",
     x: 54, y: 46, w: 5, h: 4
   },
   {
     id: "genetics-facility",
-    name: "Genetics Facility",
+    name: "Laboratoire de génétique",
     type: "Bâtiment",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
-    notes: "Installation de génétique.",
-    x: 59, y: 50, w: 5, h: 4
+    notes: "Installation de recherches génétique Genesis.",
+    x: 60, y: 48, w: 5, h: 4
   },
   {
     id: "helipad",
@@ -64,7 +64,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Héliport principal.",
-    x: 38, y: 55, w: 5, h: 4
+    x: 43, y: 54, w: 4, h: 4
   },
   {
     id: "bassin-mosasaurus",
@@ -72,10 +72,10 @@ const ZONES = [
     type: "Enclos",
     category: "parc-central",
     status: "Actif",
-    dinos: 0,
+    dinos: 1,
     species: ["Mosasaurus"],
     notes: "Bassin de confinement.",
-    x: 61, y: 40, w: 6, h: 5
+    x: 57, y: 40, w: 6, h: 5
   },
   {
     id: "enclo-atrociraptors",
@@ -85,8 +85,8 @@ const ZONES = [
     status: "Actif",
     dinos: 0,
     species: ["Atrociraptor"],
-    notes: "Enclos sécurisé.",
-    x: 36, y: 42, w: 5, h: 5
+    notes: "Enclos sécurisé des Atrociraptors.",
+    x: 38, y: 37, w: 5, h: 5
   },
   {
     id: "enclos-tarbosaure",
@@ -96,19 +96,19 @@ const ZONES = [
     status: "Actif",
     dinos: 0,
     species: ["Tarbosaurus"],
-    notes: "Enclos du Tarbosaure.",
-    x: 56, y: 36, w: 5, h: 5
+    notes: "Enclos sécurisé des Tarbosaures.",
+    x: 56, y: 34, w: 5, h: 5
   },
   {
     id: "zone-hybride",
-    name: "Zone Confiné Hybride",
+    name: "Enclos Hybrides",
     type: "Enclos",
     category: "parc-central",
     status: "Actif",
     dinos: 0,
     species: [],
     notes: "Confinement des hybrides. Accès restreint.",
-    x: 50, y: 55, w: 6, h: 5
+    x: 49, y: 49, w: 6, h: 5
   },
 
   // ===================== FORÊT =====================
@@ -132,7 +132,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Zone non réclamée.",
-    x: 32, y: 60, w: 5, h: 9
+    x: 32, y: 57, w: 5, h: 9
   },
   {
     id: "ruines-yliana",
@@ -342,7 +342,7 @@ const ZONES = [
     dinos: 0,
     species: [],
     notes: "Falaises escarpées.",
-    x: 25.5, y: 26, w: 2, h: 10
+    x: 25.5, y: 40, w: 2, h: 20
   },
 
   // ===================== AQUATIQUE =====================
